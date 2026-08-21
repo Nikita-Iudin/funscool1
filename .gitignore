@@ -1,0 +1,6 @@
+# Raw source photos — already processed into optimized WebP under assets/img/
+assets/slider/
+slider2/
+
+# OS junk
+.DS_Store
