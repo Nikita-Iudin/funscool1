@@ -4,3 +4,6 @@ slider2/
 
 # OS junk
 .DS_Store
+
+# Real secrets go here on prod — filled in manually, never committed
+config.php
